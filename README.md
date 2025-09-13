@@ -1,31 +1,35 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/tPVgLsdF)
 | Name | NRP | Class |
 | ---- | --- | ----- |
-| ...  | ... | ...   |
+| Willy Marcelius  | 5025241096 | Jaringan Komputer C   |
 
 ## Task 1
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{Ja0G_Bbbb4ng3t_S1_CI90KEYB3GTLK4TPE96967I55G44LL0xl0vel12k5bbtrqur3ol1me652gbb3_077626e655236e0a0b34308786b5a395}
+`
 
 > a. Berapa banyak packet yang terekam pada file pcapng?
 
 > _a. How many packets are recorded in the pcapng file?_
 
-**Answer:** `put your answer here`
+**Answer:** `9596`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `Tidak menggunakan filter apapun`
 
 - Explanation
 
-  `put your explanation here`
+  `Soal ini tidak memerlukan filter apapun karena total packet yang terekam pada file pcapng sudah terlihat di bagian kanan bawah wireshark`
+  
+  ![WhatsApp Image 2025-09-14 at 01 20 55_022b803e](https://github.com/user-attachments/assets/e1407d21-b642-4fe7-aa70-363bc71364c4)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-12 at 19 44 50_d6884417](https://github.com/user-attachments/assets/403facd2-aa1c-4a55-981d-c9c462db5968)
 
 <br>
 <br>
@@ -34,19 +38,22 @@
 
 > _b. How many types of protocol (totals) are recorded in the traffic?_
 
-**Answer:** `put your answer here`
+**Answer:** `12`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `Tidak menggunakan filter apapun.`
 
 - Explanation
 
-  `put your explanation here`
+  `Pada soal ini tidak diperlukan filter apapun, dikarenakan total banyaknya jenis protocol dapat kita temukan langsung pada bagian statistics -> protocol hierarchy. Dapat dihitung jumlah protocol yang terdapat ada 12.`
+
+  ![WhatsApp Image 2025-09-14 at 01 41 42_c50ac4ca](https://github.com/user-attachments/assets/c906140e-69ee-4fbc-a9ac-b76285e643a1)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-12 at 19 44 50_d6884417](https://github.com/user-attachments/assets/403facd2-aa1c-4a55-981d-c9c462db5968)
 
 <br>
 <br>
@@ -55,19 +62,22 @@
 
 > _c. How many types of TCP-based applications protocol are recorded in the traffic?_
 
-**Answer:** `put your answer here`
+**Answer:** `8`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `Tidak menggunakan filter apapun/`
 
 - Explanation
 
-  `put your explanation here`
+  `Pada soal ini tidak diperlukan filter apapun, dikarenakan total banyaknya jenis protocol berbasis TCP dapat kita temukan langsung pada bagian statistics -> protocol hierarchy. Dapat dihitung jumlah protocol yang terdapat ada 8.`
+
+  ![WhatsApp Image 2025-09-14 at 01 47 10_40d48307](https://github.com/user-attachments/assets/9a176fc7-bb86-4c5b-8041-f6e786a5ff3e)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-12 at 19 44 50_d6884417](https://github.com/user-attachments/assets/403facd2-aa1c-4a55-981d-c9c462db5968)
 
   <br>
   <br>
@@ -76,43 +86,50 @@
 
 > _d. How many packets with pure TCP protocol are recorded in the traffic (without data)?_
 
-**Answer:** `put your answer here`
+**Answer:** `3223`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `tcp && !http && !vnc && !ftp && !udp && !hipercontracer && !data && !telnet && !thrift && !sigcomp`
 
 - Explanation
 
-  `put your explanation here`
+  `Karena pada soal hanya diminta packet dengan protokol TCP murni, saya menggunakan ekspresi filter seperti di atas, yang bertujuan hanya menampilkan packet berbasis protokol tcp, dengan me-negasikan protokol berbasis lainnya.`
+
+  ![WhatsApp Image 2025-09-14 at 01 56 10_5a43873d](https://github.com/user-attachments/assets/3967be71-0a77-4fa5-ae8f-c76902f7ad8c)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-12 at 19 44 50_d6884417](https://github.com/user-attachments/assets/403facd2-aa1c-4a55-981d-c9c462db5968)
 
 ## Task 2
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{N1c3_0ne_b4nggg_ZEVZOHNNKGyuMM13ycshjambgznejfpvfrgnsc3r4t0ps15539622158338777360_62edc497ece0c9b000694a1e38a7f604}`
 
 > a. Berapa banyak packet berhasil yang berbasis murni TCP dan memiliki flag [ACK]?
 
 > _a. How many packets succeed that are pure TCP based and have [ACK] flag?_
 
-**Answer:** `put your answer here`
+**Answer:** `3209`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `tcp && !http && !vnc && !ftp && !udp && !hipercontracer && !data && !telnet && !thrift && !sigcomp && tcp.flags.ack == 1 && !tcp.analysis.flags`
 
 - Explanation
 
-  `put your explanation here`
+  `Karena pada soal hanya diminta packet dengan protokol TCP murni, saya menggunakan ekspresi filter seperti di atas, yang bertujuan hanya menampilkan packet berbasis protokol tcp, dengan me-negasikan protokol berbasis lainnya. Selain itu untuk menampilkan packet yang juga memiligi flag [ACK], dapat menggunakan command tcp.flags.ack == 1 dan kita dapat menggunakan command !tcp.analysis.flags supaya yang muncul hanyalah packet yang berhasil dan tidak error`
+
+  ![WhatsApp Image 2025-09-14 at 02 08 46_30e04d7b](https://github.com/user-attachments/assets/41022692-c3f8-434b-91a9-37a59e02c814)
+
 
 - Output result
 
-  `put your output result here`
+  <img width="2826" height="612" alt="image" src="https://github.com/user-attachments/assets/f16d2b39-629a-473d-9efa-22a687c4d7cd" />
+
 
   <br>
   <br>
