@@ -1,4 +1,4 @@
-![WhatsApp Image 2025-09-13 at 13 35 16_60d4f2e9](https://github.com/user-attachments/assets/3c0ccd40-3cf5-46a4-80f1-f61268a38d31)[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/tPVgLsdF)
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/tPVgLsdF)
 | Name | NRP | Class |
 | ---- | --- | ----- |
 | Willy Marcelius  | 5025241096 | Jaringan Komputer C   |
