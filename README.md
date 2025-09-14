@@ -564,25 +564,30 @@
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{y0u_4r3_s0_G00d_1n_F0r3nsic_RM7W47YA3ZPBRK5FJEG9K2GGPBWDYGx45y4n60gp1be2lmekziapved1taa7_1c4c2fe06f737271f00cda581f0ba35e}`
 
 > a. Berapa banyak packet berbasis FTP yang terekam pada file pcapng? (with the data)
 
 > _a. How many FTP packets are recorded in the pcapng file? (with the data)_
 
-**Answer:** `put your answer here`
+**Answer:** `81`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp || ftp-data`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya menggunakan filter ftp untuk menampilkan packet yang berbasis protocol FTP. Saya juga menambahkan filter || ftp-data untuk menampilkan packet ftp yang berkhusus untuk transfer data, seperti yang diminta pada soal (with the data). Total banyaknya packet dapat dilihat di bagian kanan bawah pada wireshark.`
+
+  ![WhatsApp Image 2025-09-14 at 19 17 15_6466b3a2](https://github.com/user-attachments/assets/8495344a-2d36-4378-8fd4-8596b342e409)
+
+  
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 14 28 09_40b605a9](https://github.com/user-attachments/assets/20560d12-9858-46b3-a520-571c66e626e2)
+
 
   <br>
   <br>
@@ -591,19 +596,22 @@
 
 > _b. What is the client's username and password in FTP connection? (write in following format username:password)_
 
-**Answer:** `put your answer here`
+**Answer:** `rey:password123lingangu`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp contains "pass"  || ftp contains "usr"`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi ftp supaya packet yang ditampilkan adalah packet yang berbasis protocol FTP. Saya juga menambahkan contains "pass" || ftp contains "usr" yang berguna untuk menyaring packet berdasarkan keberadaan string "pass" atau "usr". Setelah itu, klik kanan pada salah satu packet -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya, dapat dilihat username dan password yang tertulis.`
+
+  <img width="1385" height="558" alt="image" src="https://github.com/user-attachments/assets/f957a98f-0c43-47b6-b6c2-47e53e1e329f" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 14 28 09_40b605a9](https://github.com/user-attachments/assets/20560d12-9858-46b3-a520-571c66e626e2)
 
   <br>
   <br>
@@ -612,19 +620,22 @@
 
 > _c. Apa command client untuk melihat direktori server yang dikirimkan dalam request packet?_
 
-**Answer:** `put your answer here`
+**Answer:** `LIST`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp-data`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi di atas supaya packet yang ditampilkan berbasis protocol FTP khusus untuk transfer data. Dari data traffic yang muncul, klik kanan pada packet yang ada command "LIST" -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya dapat terlihat isi dari direktori server.`
+
+  <img width="2156" height="499" alt="image" src="https://github.com/user-attachments/assets/dcd243b0-dce3-4615-b482-8ab7afb48ce4" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 14 28 09_40b605a9](https://github.com/user-attachments/assets/20560d12-9858-46b3-a520-571c66e626e2)
 
   <br>
   <br>
@@ -633,25 +644,31 @@
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{j4rk000000mmm_g4mpp4444n9999999_18102368018i41L4hqe9iap317b321k0ncol9VZ7Z12ARJJA0CL_c1e578bbec9bd242a973bb6e5cd29ab6}`
 
 > a. Apa alamat IP dari FTP server?
 
 > _a. What is the FTP server IP Address?_
 
-**Answer:** `put your answer here`
+**Answer:** `172.16.16.101`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi ftp supaya packet yang ditampilkan adalah packet yang berbasis protocol FTP. Lalu alamat IP dapat dilihat pada traffic server. Untuk packet yang bersifat response, maka IP server adalah IP source, tetapi apabila packet bersifat request, IP server adalah IP destination. Dalam konteks ini, alamat IP nya adalah 172.16.16.101`
+
+  <img width="2236" height="712" alt="image" src="https://github.com/user-attachments/assets/f639b1b3-97e0-49b0-ac1d-36befe935037" />
+
+
+  
 
 - Output result
 
-  `put your output result here`
+  <img width="2800" height="667" alt="image" src="https://github.com/user-attachments/assets/df94a266-59d8-4e1f-b9c7-5e76a649e766" />
+
 
   <br>
   <br>
@@ -660,19 +677,22 @@
 
 > _b. How many files are there inside the FTP server directory?_
 
-**Answer:** `put your answer here`
+**Answer:** `7`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp-data`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi di atas supaya packet yang ditampilkan berbasis protocol FTP khusus untuk transfer data. Dari data traffic yang muncul, klik kanan pada packet yang ada command "LIST" -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya dapat terlihat isi dari direktori server. Ada 8 baris, yang baris paling atas adalah folder dan 7 lainnya adalah file.`
+
+  <img width="1450" height="510" alt="image" src="https://github.com/user-attachments/assets/768957ee-6b62-446e-8c60-3a240740f6f2" />
+
 
 - Output result
 
-  `put your output result here`
+  <img width="2800" height="667" alt="image" src="https://github.com/user-attachments/assets/df94a266-59d8-4e1f-b9c7-5e76a649e766" />
 
   <br>
   <br>
@@ -681,19 +701,23 @@
 
 > _c. What are the filenames used in the page.html? (write the filebames with their extensions and separate them with comma ',')_
 
-**Answer:** `put your answer here`
+**Answer:** `pokijan.jpg,research_center.jpg`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp-data`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi di atas supaya packet yang ditampilkan berbasis protocol FTP khusus untuk transfer data. Klik kanan pada packet yang ada page.html -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya dapat terlihat file yang digunakan dalam page.html.`
 
+  <img width="1026" height="372" alt="image" src="https://github.com/user-attachments/assets/369de711-a3f9-4e70-9da3-279bd62bd484" />
+
+
+  
 - Output result
 
-  `put your output result here`
+  <img width="2800" height="667" alt="image" src="https://github.com/user-attachments/assets/df94a266-59d8-4e1f-b9c7-5e76a649e766" />
 
   <br>
   <br>
@@ -702,25 +726,29 @@
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{f1nisssshs55s5s533s_l1n333ee333E3_13726299322910fhrueg27gh345215123123W2LE67HS7M9QWLH_f4205d430d55778716619b02428201b6}`
 
 > a. Apa nama file yang mengandung string terencode?
 
 > _a. What is the filename that contains encoded string?_
 
-**Answer:** `put your answer here`
+**Answer:** `secret.txt`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp-data`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi di atas supaya packet yang ditampilkan berbasis protocol FTP khusus untuk transfer data. Karena soal menanyakan tentang string terencode, saya berspekulasi bahwa pasti string tersebut ada pada file yang berekstensi .txt, pada traffic, klik kanan pada packet yang ada file secret.txt -> Follow -> TCP Stream untuk melihat isi packet. Dapat terlihat di dalamnya ada string terencode.`
+
+  <img width="2724" height="747" alt="image" src="https://github.com/user-attachments/assets/550fe337-6a72-413d-b68b-fc623fc03d39" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 14 48 08_f793aaed](https://github.com/user-attachments/assets/ee9c7e68-eaa5-4e6c-ab22-0dafb04c90e3)
+
 
   <br>
   <br>
@@ -729,19 +757,22 @@
 
 > _b. What is the filename of the previous file copy?_
 
-**Answer:** `put your answer here`
+**Answer:** `secret1.txt`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp-data`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi di atas supaya packet yang ditampilkan berbasis protocol FTP khusus untuk transfer data. Dapat terlihat ada packet yang mengandung file secret.txt dan ada juga packet yang mengandung file secret1.txt. Ini sudah terlihat secara jelas, bahwa file secret1.txt adalah file hasil copy dari file secret.txt`
+
+  <img width="2456" height="765" alt="image" src="https://github.com/user-attachments/assets/fa529260-1602-4a59-9666-7adbdc697dad" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 14 48 08_f793aaed](https://github.com/user-attachments/assets/ee9c7e68-eaa5-4e6c-ab22-0dafb04c90e3)
 
   <br>
   <br>
@@ -750,23 +781,30 @@
 
 > _c. Apa decoded string dari file tersebut?_
 
-**Answer:** `put your answer here`
+**Answer:** `Pada suatu hari Rey bertemu dengan Nailong the Milk Dragon. Ketika bertemu, Rey mengajarkan Nailong apa itu Jaringan Komputer. Nailong pun senang karena ternyata Jaringan Komputer itu gampang.`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `ftp-data`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi di atas supaya packet yang ditampilkan berbasis protocol FTP khusus untuk transfer data. Dari soal sebelumnya, sudah diketahui bahwa file secret.txt yang mengandung string terencode. Klik kanan pada packet tersebut -> Follow -> TCP Stream untuk melihat isi packet. Copy stringnya, buka website https://dencode.com/string dan paste string pada tempat yang disediakan. Lihat pada bagian Base64, decoded stringnya ada pada bagian itu.`
+
+  <img width="3618" height="1692" alt="image" src="https://github.com/user-attachments/assets/3ae3ff4a-6257-49eb-a6fd-18bbdcf93411" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 14 48 08_f793aaed](https://github.com/user-attachments/assets/ee9c7e68-eaa5-4e6c-ab22-0dafb04c90e3)
 
   <br>
   <br>
 
 ## Summary
 
+Praktikum jarkom modul 1 Wireshark ini pada dasarnya bertujuan melatih kemampuan analisis lalu lintas data yang terjadi antara client dan server. Melalui penangkapan packet, saya belajar membedakan jenis protokol seperti HTTP, FTP, dan Telnet, serta menelusuri isi komunikasi untuk menemukan informasi penting seperti kredensial login, perintah yang dijalankan, hingga file yang ditransfer. Dari praktik ini, saya tidak hanya berlatih menggunakan filter dan fitur Follow Stream di Wireshark, tetapi juga mengasah keterampilan menghubungkan packets menjadi sebuah alur cerita yang utuh mengenai apa yang sedang berlangsung dalam komunikasi tersebut.
+
 ## Problems
+
+Pada praktikum modul 1 ini masalah utama saya adalah ketidaktahuan saya dalam bagaimana cara mengakses soal menggunakan netcat. Saat saya bertanya tanya ke teman saya melalui chat pribadi tentang bagaimana cara mengakses soalnya, banyak yang menyarankan menggunakan wsl. Saya tidak pernah menginstall wsl sebelumnya, jadi pada saat itu juga saya install wsl. Proses penginstallan tidak berjalan mulus dan memakan waktu lama. Pada akhirnya, saya baru bisa mengakses soal jam 8 malam dan baru mulai mengerjakan di jam 8. Selain itu, saya sempat terkejut saat pertama kali melihat soalnya, hal ini dikarenakan saya yang belum familiar dengan CTF sebelumnya. Akan tetapi, saya dapat beradaptasi dengan cepat dan memahami alur cara pengerjaan praktikum.
