@@ -18,7 +18,7 @@
 
 - Filter expression
 
-  `Tidak menggunakan filter apapun`
+  `Tidak menggunakan filter apapun.`
 
 - Explanation
 
@@ -66,7 +66,7 @@
 
 - Filter expression
 
-  `Tidak menggunakan filter apapun/`
+  `Tidak menggunakan filter apapun.`
 
 - Explanation
 
