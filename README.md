@@ -121,7 +121,7 @@
 
 - Explanation
 
-  `Karena pada soal hanya diminta packet dengan protokol TCP murni, saya menggunakan ekspresi filter seperti di atas, yang bertujuan hanya menampilkan packet berbasis protokol tcp, dengan me-negasikan protokol berbasis lainnya. Selain itu untuk menampilkan packet yang juga memiligi flag [ACK], dapat menggunakan command tcp.flags.ack == 1 dan kita dapat menggunakan command !tcp.analysis.flags supaya yang muncul hanyalah packet yang berhasil dan tidak error`
+  `Karena pada soal hanya diminta packet dengan protokol TCP murni, saya menggunakan ekspresi filter seperti di atas, yang bertujuan hanya menampilkan packet berbasis protokol tcp, dengan me-negasikan protokol berbasis lainnya. Selain itu untuk menampilkan packet yang juga memiliki flag [ACK], dapat menggunakan command tcp.flags.ack == 1 dan kita dapat menggunakan command !tcp.analysis.flags supaya yang muncul hanyalah packet yang berhasil dan tidak error`
 
   ![WhatsApp Image 2025-09-14 at 02 08 46_30e04d7b](https://github.com/user-attachments/assets/41022692-c3f8-434b-91a9-37a59e02c814)
 
@@ -138,19 +138,24 @@
 
 > _b. How many packets succeed that are pure TCP based and have only [ACK] flag?_
 
-**Answer:** `put your answer here`
+**Answer:** `3172`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `tcp && !http && !vnc && !ftp && !udp && !hipercontracer && !data && !telnet && !thrift && !sigcomp && tcp.flags.ack == 1 && !tcp.analysis.flags && tcp.flags.cwr == 0 && tcp.flags.syn == 0 && tcp.flags.fin == 0 && tcp.flags.push == 0 && tcp.flags.res == 0 && tcp.flags.reset == 0`
 
 - Explanation
 
-  `put your explanation here`
+  `Mirip seperti soal sebelumnya, saya menggunakan ekspresi filter seperti di atas, yang bertujuan hanya menampilkan packet berbasis protokol tcp, dengan me-negasikan protokol berbasis lainnya. Selain itu untuk menampilkan packet yang juga memiliki flag [ACK], dapat menggunakan command tcp.flags.ack == 1 dan kita dapat menggunakan command !tcp.analysis.flags supaya yang muncul hanyalah packet yang berhasil dan tidak error. Akan tetapi, karena pada soal ini diminta yang hanya memiliki flag [ACK], saya menegaskan command dengan membuat kondisi false untuk flags selain ack.`
+
+  ![WhatsApp Image 2025-09-14 at 11 32 51_e59a1386](https://github.com/user-attachments/assets/6fc2a4cc-e841-4713-aef0-13d74a26d036)
+
+
+  
 
 - Output result
 
-  `put your output result here`
+  <img width="2826" height="612" alt="image" src="https://github.com/user-attachments/assets/f16d2b39-629a-473d-9efa-22a687c4d7cd" />
 
   <br>
   <br>
@@ -159,19 +164,22 @@
 
 > _c. How many packets succeed that are pure TCP based and contain flags other than just [ACK] flag?_
 
-**Answer:** `put your answer here`
+**Answer:** `49`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `tcp && !http && !vnc && !ftp && !udp && !hipercontracer && !data && !telnet && !thrift && !sigcomp && !tcp.analysis.flags && !(tcp.flags.ack == 1  && tcp.flags.cwr == 0 && tcp.flags.syn == 0 && tcp.flags.fin == 0 && tcp.flags.push == 0 && tcp.flags.res == 0 && tcp.flags.reset == 0)`
 
 - Explanation
 
-  `put your explanation here`
+  `Soal kali ini merupakan kondisi yang berbalik dengan soal sebelumnya. saya menggunakan ekspresi filter seperti di atas, yang bertujuan hanya menampilkan packet berbasis protokol tcp, dengan me-negasikan protokol berbasis lainnya. Selain itu kita dapat menggunakan command !tcp.analysis.flags supaya yang muncul hanyalah packet yang berhasil dan tidak error. Akan tetapi karena pada soal ini diminta packet yang memiliki flag SELAIN hanya [ACK] Saya membuat kondisi yang negasi atau kebalikan dari filter sebelumnya. Artinya, filter ini menolak packet yang hanya [ACK], sehingga yang muncul adalah packet yang memiliki flag lain selain hanya [ACK]. Bisa juga packet yang tidak mengandung [ACK] sama sekali tapi punya flag lainnya.`
+
+  ![WhatsApp Image 2025-09-14 at 11 47 37_8e56cb19](https://github.com/user-attachments/assets/6ae0a8d3-7f00-4d5e-b527-8553588319a6)
+
 
 - Output result
 
-  `put your output result here`
+  <img width="2826" height="612" alt="image" src="https://github.com/user-attachments/assets/f16d2b39-629a-473d-9efa-22a687c4d7cd" />
 
   <br>
   <br>
@@ -180,25 +188,29 @@
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{W0w_Y0uU_h4V33e_d0n3_444_90od_j0bB_RZ543g0dl1k3iu1jvoxfrdvvmxzuafhton_48df19d1a377c3aaad4e55005d4a778c}`
 
 > a. Pada port berapa client telnet terbuka?
 
 > _a. In what port is the telnet client open?_
 
-**Answer:** `put your answer here`
+**Answer:** `54184`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `telnet`
 
 - Explanation
 
-  `put your explanation here`
+  `Untuk soal ini saya menggunakan filter di atas supaya packet yang muncul berbasis telnet. Lalu port client yang terbuka dapat langsung terlihat di bagian kiri bawah, pada bagian dst port`
+
+  ![WhatsApp Image 2025-09-14 at 11 57 14_9bd5f1af](https://github.com/user-attachments/assets/2365937d-438f-4d66-9444-82852ff68b9a)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-12 at 21 20 26_b12a3610](https://github.com/user-attachments/assets/8cfce819-93ad-4caa-86a3-cd597d63c142)
+
 
   <br>
   <br>
@@ -207,19 +219,24 @@
 
 > _b. How many bytes of the response files are sent from the server?_
 
-**Answer:** `put your answer here`
+**Answer:** `1449`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `telnet && ip.src == 172.16.16.102`
 
 - Explanation
 
-  `put your explanation here`
+  `Pada soal ini saya menggunakan filter telnet yang bertujuan untuk menampilkan packet yang berbasis protocol telnet. Saya juga menambahkan ip.src == 172.16.16.102 yang merupakan IP source, hal ini dikarenakan soal meminta file response yang dikirim dari server, maka fokusnya adalah pada paket yang keluar dari server (IP source). Setelah menggunakan filter ini, byte file response dapat dilihat pada bagian Statistics -> Protocol Hierarchy dan jawaban dapat terlihat pada bagian end bytes protocol Telnet.`
+
+  ![WhatsApp Image 2025-09-14 at 12 08 01_3ed545de](https://github.com/user-attachments/assets/ae684e28-9347-4668-8ea4-51764a0466fc)
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-12 at 21 20 26_b12a3610](https://github.com/user-attachments/assets/8cfce819-93ad-4caa-86a3-cd597d63c142)
+
+  
+
 
   <br>
   <br>
@@ -228,19 +245,22 @@
 
 > _c. What telnet client's username is used to connect with the server?_
 
-**Answer:** `put your answer here`
+**Answer:** `jovyan`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `telnet`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya menggunakan filter telnet supaya packet yang muncul adalah yang berbasis protocol telnet. Lalu, saya klik kanan pada salah satu packet -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya, terlihat pada bagian last login bahwa username yang digunakan client adalah "jovyan".`
+
+  ![WhatsApp Image 2025-09-14 at 12 21 46_9d157c26](https://github.com/user-attachments/assets/b9aec755-e938-4858-bd17-2a1acc26b30a)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-12 at 21 20 26_b12a3610](https://github.com/user-attachments/assets/8cfce819-93ad-4caa-86a3-cd597d63c142)
 
   <br>
   <br>
@@ -249,19 +269,22 @@
 
 > _d. What is the telnet client's password?_
 
-**Answer:** `put your answer here`
+**Answer:** `123`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `telnet`
 
 - Explanation
 
-  `put your explanation here`
+  `Sama seperti filter sebelumnya, saya menggunakan filter telnet supaya packet yang muncul adalah yang berbasis protocol telnet. Lalu, saya klik kanan pada salah satu packet -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya, terlihat pada bagian password bahwa password client adalah "123".`
+
+  ![WhatsApp Image 2025-09-14 at 12 26 40_3644b808](https://github.com/user-attachments/assets/a71467e2-2825-423f-96b9-59c43fd563c5)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-12 at 21 20 26_b12a3610](https://github.com/user-attachments/assets/8cfce819-93ad-4caa-86a3-cd597d63c142)
 
   <br>
   <br>
