@@ -1,4 +1,4 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/tPVgLsdF)
+![WhatsApp Image 2025-09-13 at 13 35 16_60d4f2e9](https://github.com/user-attachments/assets/3c0ccd40-3cf5-46a4-80f1-f61268a38d31)[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/tPVgLsdF)
 | Name | NRP | Class |
 | ---- | --- | ----- |
 | Willy Marcelius  | 5025241096 | Jaringan Komputer C   |
@@ -293,25 +293,29 @@
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{G04t__a4n4liz333er_X0O7HXH5UEOPJDFE2L5Sfr0g34n758wgfqwfk71r3ys0643420545_1a482f90b241a4f499cec9e30c504314}`
 
 > a. Apa perintah pertama yang ditulis client pada koneksi telnet?
 
 > _a. What is the first command that client wrote on telnet connection?_
 
-**Answer:** `put your answer here`
+**Answer:** `echo`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `telnet`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya menggunakan filter telnet supaya packet yang muncul adalah yang berbasis protocol telnet. Lalu, saya klik kanan pada salah satu packet -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya, terlihat pada bahwa client menjalankan perintah "echo".`
+
+  ![WhatsApp Image 2025-09-14 at 14 50 28_97579ed7](https://github.com/user-attachments/assets/4adf2913-6819-4f69-85ce-e61178ceb65a)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 12 48 25_a3825b97](https://github.com/user-attachments/assets/143a0c26-ceec-4d28-b570-ab117dc30cbc)
+
 
   <br>
   <br>
@@ -320,19 +324,23 @@
 
 > _b. What is the name of .txt file on the server (write with the extension)?_
 
-**Answer:** `put your answer here`
+**Answer:** `test.txt`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `telnet`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya menggunakan filter telnet supaya packet yang muncul adalah yang berbasis protocol telnet. Lalu, saya klik kanan pada salah satu packet -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya, scroll ke bawah sampai terlihat ada file yang bernama test.txt`
+
+  ![WhatsApp Image 2025-09-14 at 14 54 56_65d7e189](https://github.com/user-attachments/assets/b0726fc0-3525-43d8-ba50-076bc74e416d)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 12 48 25_a3825b97](https://github.com/user-attachments/assets/86ab8de5-7a41-491f-a299-d488050b3325)
+
 
   <br>
   <br>
@@ -341,19 +349,23 @@
 
 > _c. What is the first word that the client inserted into the previous file?_
 
-**Answer:** `put your answer here`
+**Answer:** `Jarkom`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `telnet`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya menggunakan filter telnet supaya packet yang muncul adalah yang berbasis protocol telnet. Lalu, saya klik kanan pada salah satu packet -> Follow -> TCP Stream untuk melihat isi packet. Di dalamnya, scroll ke bawah sampai terlihat ada frasa bertuliskan "Jarkom gampang". Karena pada soal hanya diminta kata pertama, maka jawaban yang diambil adalah "Jarkom".`
+
+  ![WhatsApp Image 2025-09-14 at 15 05 42_b334f378](https://github.com/user-attachments/assets/112e7b14-0a00-4b38-a4b6-c873093418f3)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 12 48 25_a3825b97](https://github.com/user-attachments/assets/cc15b105-2618-4f8f-930a-89ac7e8ac6cc)
+
 
   <br>
   <br>
@@ -362,25 +374,29 @@
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{n4il0ng_m1lk_dr4g000n_3EG30GP3LOVNBTBM1A43YH4URRXE4Bcr0cif2s9otnw4m0xg5wm2mpb438_11d8ca4ae31167c0711e3f4ee9dc3c57}`
 
 > a. Berapa banyak packet berbasis HTTP yang terekam pada file pcapng?
 
 > _a. How many HTTP packets are recorded in the pcapng file?_
 
-**Answer:** `put your answer here`
+**Answer:** `298`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `http`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi http supaya packet yang ditampilkan adalah packet yang berbasis HTTP. Setelah itu, jumlah banyaknya packet dapat terlihat di kanan bawah wireshark.`
+
+  <img width="3840" height="2400" alt="image" src="https://github.com/user-attachments/assets/678619dc-f3ea-4c50-b3d1-9b92ba1c0237" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 13 26 52_130de1f5](https://github.com/user-attachments/assets/b12c9370-650e-4f5b-bd4d-f5eb36b0fecc)
+
 
   <br>
   <br>
@@ -389,19 +405,22 @@
 
 > _b. How many response HTTP packets are recorded in the traffic?_
 
-**Answer:** `put your answer here`
+**Answer:** `149`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `http.response`
 
 - Explanation
 
-  `put your explanation here`
+  `Mirip seperti sebelumnya, tapi karena pada soal ini hanya diminta HTTP packet yang berupa response, saya menggunakan filter http.response, filter ini akan menampilkan packet berbasis protocol HTTP yang berupa response. Total banyak packet dapat dilihat di sebelah kanan bawah wireshark`
+
+  ![WhatsApp Image 2025-09-14 at 15 21 39_fdff1964](https://github.com/user-attachments/assets/b417fc86-f917-43b7-af33-f762ab4684c6)
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 13 26 52_130de1f5](https://github.com/user-attachments/assets/b12c9370-650e-4f5b-bd4d-f5eb36b0fecc)
 
   <br>
   <br>
@@ -410,19 +429,24 @@
 
 > _c. How many HTTP packets that succeed?_
 
-**Answer:** `put your answer here`
+**Answer:** `296`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `http && !tcp.analysis.flags`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi http supaya packet yang ditampilkan adalah packet yang berbasis HTTP. Saya juga menambahkan ekspresi !tcp.analysis.flags yang bertujuan untuk menampilkan packet yang berhasil saja dan tidak error. Ekspresi yang serupa yang saya pakai di soal task nomor 2. Total banyaknya packet yang berhasil dapat dilihat di bagian kanan bawah pada wireshark.`
+
+  ![WhatsApp Image 2025-09-14 at 15 26 48_29b419c9](https://github.com/user-attachments/assets/51fa468c-43c5-458c-bdf5-a0f790e9a1c1)
+
+
+  
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 13 26 52_130de1f5](https://github.com/user-attachments/assets/b12c9370-650e-4f5b-bd4d-f5eb36b0fecc)
 
   <br>
   <br>
@@ -431,19 +455,22 @@
 
 > _d. What is the client HTTP IP Address in connection with other local machine?_
 
-**Answer:** `put your answer here`
+**Answer:** `172.16.16.101`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `http`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi http supaya packet yang ditampilkan adalah packet yang berbasis HTTP. Setelah itu pada traffic, dapat dilihat packet yang protocolnya adalah HTTP/JSON. IP dari client inilah yang tersambung lokal dengan mesin lain.`
+
+  <img width="2345" height="455" alt="image" src="https://github.com/user-attachments/assets/13ad6f6a-6ad4-4579-a52b-795a7d32c56c" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 13 26 52_130de1f5](https://github.com/user-attachments/assets/b12c9370-650e-4f5b-bd4d-f5eb36b0fecc)
 
   <br>
   <br>
@@ -452,25 +479,29 @@
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{br0mb44rdin0u_Cr0ccc0c0c0cdi1l10l_9497711866awaesaf6x3ry02jxsh1n0buJHYAZFCXLUU8SPP_eb93e015737488400f9da3a66b265f12}`
 
 > a. Apakah kamu menemukan fake flag? Tuliskan seluruhnya!
 
 > _a. Did you find the fake flag? Write it whole!_
 
-**Answer:** `put your answer here`
+**Answer:** `FakeFlag{JarkomGampang}`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `http contains "flag"`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi http supaya packet yang ditampilkan adalah packet yang berbasis HTTP. Saya juga menambahkan contains "flag" yang berguna untuk menyaring packet berdasarkan keberadaan string "flag". Setelah itu, klik kanan pada packet -> Follow -> HTTP Stream untuk melihat isi packet. Di dalamnya, dapat dilihat "FakeFlag{JarkomGampang}".`
+
+  <img width="1040" height="736" alt="image" src="https://github.com/user-attachments/assets/53b4bab2-b9fe-4717-a816-2a9914e3be97" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 13 35 17_92b5fcf2](https://github.com/user-attachments/assets/da5e1e54-5745-482b-b0cc-0eeaba1a73d7)
+
 
   <br>
   <br>
@@ -479,19 +510,22 @@
 
 > _b. Write the written username and password! (format username:password)_
 
-**Answer:** `put your answer here`
+**Answer:** `Rey:123 `
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `http contains "pass"`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi http supaya packet yang ditampilkan adalah packet yang berbasis HTTP. Saya juga menambahkan contains "pass" yang berguna untuk menyaring packet berdasarkan keberadaan string "pass". Setelah itu, klik kanan pada packet -> Follow -> HTTP Stream untuk melihat isi packet. Di dalamnya, dapat dilihat username dan password yang tertulis.`
+
+  <img width="1021" height="741" alt="image" src="https://github.com/user-attachments/assets/01b1bb0c-8c08-4623-9987-fdbe294efb94" />
+
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 13 35 17_92b5fcf2](https://github.com/user-attachments/assets/da5e1e54-5745-482b-b0cc-0eeaba1a73d7)
 
   <br>
   <br>
@@ -500,25 +534,28 @@
 
 - Flag
 
-  `put your flag here`
+  `JARKOM25{tr4l4lel0_tr1lil1_89sitc1ak6k3b0s0sPH9BK8O73LPTPNQ_73a58175590336df162102c491f55c82}`
 
 > Apa nama gambar yang direquest oleh client? (tulis dengan ekstensinya)
 
 > _What is the image that is being requested by the client? (write with its extension)_
 
-**Answer:** `put your answer here`
+**Answer:** `donalbebek.jpg`
 
 - Filter expression
 
-  `put your filter here (if any)`
+  `http contains "jpg"`
 
 - Explanation
 
-  `put your explanation here`
+  `Saya memfilterkannya menggunakan ekspresi http supaya packet yang ditampilkan adalah packet yang berbasis HTTP. Saya juga menambahkan contains "jpg" yang berguna untuk menyaring packet berdasarkan keberadaan string "jpg". Hal ini dikarenakan file gambar yang biasanya berekstensi "jpg".`
+  
+  <img width="2276" height="397" alt="image" src="https://github.com/user-attachments/assets/03201fde-9e71-459e-b41b-e6f9e45b183b" />
 
 - Output result
 
-  `put your output result here`
+  ![WhatsApp Image 2025-09-13 at 13 37 21_263aac89](https://github.com/user-attachments/assets/e72824d0-340a-4f6a-908a-919ab1132477)
+
 
   <br>
   <br>
